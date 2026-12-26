@@ -8,7 +8,7 @@ MEOW Browser — экспериментальный браузер для Window
 
 ## Preview
 
-*Screenshots coming soon.*
+<img width="1333" height="868" alt="main" src="https://github.com/user-attachments/assets/2829b9cf-ba5f-406c-9467-7c060cb7b4e7" />
 
 ---
 
