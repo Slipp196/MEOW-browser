@@ -1,0 +1,14 @@
+{
+  "name": "hype-browser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A customizable Chromium browser",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "electron . --hype-smoke"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}

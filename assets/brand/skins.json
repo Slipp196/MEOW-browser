@@ -1,0 +1,8 @@
+{
+  "default": "dark",
+  "skins": [
+    { "id": "dark", "name": "Dark", "tint": "#303137" },
+    { "id": "purple", "name": "Purple", "tint": "#8c28df" },
+    { "id": "glass", "name": "Glass", "tint": "#6951ad" }
+  ]
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hype</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="back" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+<symbol id="reload" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M6 10v10h12V10M10 20v-6h4v6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+<symbol id="more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M4 7h10m4 0h2M4 17h2m4 0h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></symbol>
+</defs></svg>
+<header id="chrome">
+  <div class="tabbar"><div id="tabs"></div><button id="newTab" class="icon addtab" title="Новая вкладка (Ctrl+T)"></button><div class="drag"></div>
+  </div>
+  <div class="toolbar"><div class="nav"><button id="back" class="icon" title="Назад"></button><button id="forward" class="icon" title="Вперёд"></button><button id="reload" class="icon" title="Обновить"></button></div>
+    <form id="addressForm" class="address"><input id="address" autocomplete="off" spellcheck="false" placeholder="Поиск или адрес сайта"></form>
+    <div class="tools"><button type="button" id="bookmark" class="icon" title="Добавить в закладки"></button><button id="menu" class="icon menu" title="Меню"></button></div>
+  </div>
+</header>
+<main id="content"></main>
+<script src="renderer.js"></script></body></html>

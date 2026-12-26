@@ -1,0 +1,12 @@
+{
+  "name": "hype-browser",
+  "version": "15.0.0",
+  "private": true,
+  "description": "Native Windows browser using Chromium through WebView2",
+  "scripts": {
+    "start": "dotnet run --project native/Hype.csproj",
+    "test": "dotnet run --project native/Hype.csproj -- --smoke",
+    "build": "powershell -NoProfile -File publish.ps1",
+    "test:stress": "dotnet run --project native/Hype.csproj -- --stress"
+  }
+}
